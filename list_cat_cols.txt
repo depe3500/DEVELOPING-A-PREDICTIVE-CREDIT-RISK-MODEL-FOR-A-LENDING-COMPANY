@@ -1,0 +1,1 @@
+["term_months", "grade", "sub_grade", "emp_length", "emp_title", "home_ownership", "verification_status", "purpose", "addr_state", "initial_list_status", "loan_status"]
